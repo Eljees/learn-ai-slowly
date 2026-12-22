@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learning AI, Slowly</title>
+<meta name="description" content="Learn AI, LLMs, agents and evals slowly, in simple words. 24 short lessons, a 36-word glossary, and the latest AI news explained plainly.">
+<meta property="og:title" content="Learning AI, Slowly">
+<meta property="og:description" content="Learn AI, LLMs, agents and evals slowly, in simple words. Short lessons, plain glossary, latest news explained.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jains99.github.io/learn-ai-slowly/">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>Learning AI, Slowly</h1>
+  <p class="tagline">AI, LLMs, agents and evals — slowly, in simple words. One small lesson at a time.</p>
+  <nav class="tabs" aria-label="Sections">
+    <button type="button" class="tab" data-view="today">Today</button>
+    <button type="button" class="tab" data-view="path">The Path</button>
+    <button type="button" class="tab" data-view="words">Words</button>
+    <button type="button" class="tab" data-view="latest">Latest</button>
+  </nav>
+</header>
+
+<main>
+  <section id="view-today" class="view" aria-label="Today"></section>
+  <section id="view-path" class="view" aria-label="The Path" hidden></section>
+  <section id="view-words" class="view" aria-label="Words" hidden>
+    <div class="words-controls">
+      <label class="search-label" for="word-search">Search words</label>
+      <input id="word-search" type="search" placeholder="Try: token, agent, eval…" autocomplete="off">
+      <div id="word-filters" class="filters" role="group" aria-label="Word categories"></div>
+    </div>
+    <div id="words-list"></div>
+  </section>
+  <section id="view-latest" class="view" aria-label="Latest" hidden></section>
+</main>
+
+<footer>
+  <p>Made by <a href="https://github.com/jains99">@jains99</a> · Progress is saved only in your own browser.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
